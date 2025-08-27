@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS djangotp57o43m;
+
